@@ -44,6 +44,5 @@ The distribution and source distribution are created and published on PyPi. Just
 On GitHub, draft a new release, set the version number with the created tag ("Existing tag" should read).
 Set the release title with "Version 0.0.0" (with number, you get it?).
 Copy-paste corresponding section of the changelog file in the release description.
-Add the created archive file.
 
 You can now publish the release.
