@@ -39,7 +39,7 @@ Call the script to create the archive:
 ./create_archive.sh
 ```
 
-The distribution and source distribution are created and published on PyPi. Just add your username and password when prompted.
+The distribution and source distribution are created and published on PyPI. Just add your username and password when prompted.
 
 On GitHub, draft a new release, set the version number with the created tag ("Existing tag" should read).
 Set the release title with "Version 0.0.0" (with number, you get it?).
